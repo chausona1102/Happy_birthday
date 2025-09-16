@@ -1,0 +1,222 @@
+html {
+    width: 100vw;
+}
+
+#wrapper {
+    display: none;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 20vh;
+    width: 100vw;
+    animation: fadeIn 1s forwards linear;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: tranSlate(0, 30px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: rotateY(0);
+    }
+}
+
+.flag {
+    margin: 0 auto;
+    height: 20vh;
+    width: 50vw;
+    border-radius: 25px;
+    box-shadow: 4px 10px 20px #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(221, 65, 65);
+}
+
+#flag-div {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+#flag-div img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    transform: translate(30vw, -70%);
+    width: 20vw;
+}
+
+.img {
+    width: 10vw;
+}
+
+#scroll {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#scroll img {
+    display: block;
+    margin: 0 auto;
+}
+
+.label {
+    color: #fff;
+    font-size: 3rem;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+
+.label span {
+    display: inline-block;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+.label span:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.label span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.label span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.label span:nth-child(4) {
+    animation-delay: 0.6s;
+}
+
+.label span:nth-child(5) {
+    animation-delay: 0.8s;
+}
+
+.label span:nth-child(6) {
+    animation-delay: 1s;
+}
+
+.label span:nth-child(7) {
+    animation-delay: 1.2s;
+}
+
+.label span:nth-child(8) {
+    animation-delay: 1.4s;
+}
+
+.label span:nth-child(9) {
+    animation-delay: 1.6s;
+}
+
+.label span:nth-child(10) {
+    animation-delay: 1.8s;
+}
+
+.label span:nth-child(11) {
+    animation-delay: 2s;
+}
+
+.label span:nth-child(12) {
+    animation-delay: 2.2s;
+}
+
+.label span:nth-child(13) {
+    animation-delay: 2.4s;
+}
+
+.label span:nth-child(14) {
+    animation-delay: 2.6s;
+}
+
+.label span:nth-child(15) {
+    animation-delay: 2.8s;
+}
+
+.ranbow {
+    animation: tranSlate 5s linear infinite;
+}
+
+.bomb {
+    margin-left: 5vw;
+}
+
+@keyframes tranSlate {
+    0% {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        transform: translate(30vw, -70%);
+        width: 20vw;
+    }
+
+    50% {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        transform: translate(20vw, -70%);
+        width: 20vw;
+    }
+
+    100% {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        transform: translate(30vw, -70%);
+        width: 20vw;
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+    .img {
+        width: 25vw;
+        position: absolute;
+    }
+
+    .flag {
+        z-index: -1000;
+        width: 99vw;
+    }
+
+    .img1 {
+        left: 0;
+    }
+
+    .img2 {
+        margin-right: -16px;
+        width: 40vw;
+        right: 0;
+    }
+
+    .ranbow {
+        width: 50vw !important;
+    }
+
+    .label {
+        font-size: 1.3rem;
+    }
+    #scroll img {
+        width: 100vw;
+    }
+}
